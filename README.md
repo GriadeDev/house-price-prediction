@@ -96,4 +96,4 @@ Le dataset (`train.csv`, `data_description.txt`) est déjà inclus dans le dossi
 
 
 ## Source des données
-Dataset "Ames Housing" via la compétition Kaggle [House Prices - Advanced Regression Techniques](https://www.kaggle.com/c/house-prices-advanced-regression-techniques). Utilisé ici à but éducatif/portfolio.
+Dataset "Ames Housing", compilé par Dean De Cock (Truman State University) à partir de données publiques de la ville d'Ames, Iowa. Disponible sur Kaggle. Utilisé ici à but éducatif/portfolio.
