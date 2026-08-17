@@ -93,3 +93,7 @@ pip install -r requirements.txt
 ```
 
 Le dataset (`train.csv`, `data_description.txt`) est déjà inclus dans le dossier `data/`. Il ne reste plus qu'à ouvrir le notebook `01_exploration.ipynb` dans VS Code ou Jupyter, et sélectionner l'environnement `venv` comme kernel.
+
+
+## Source des données
+Dataset "Ames Housing" via la compétition Kaggle [House Prices - Advanced Regression Techniques](https://www.kaggle.com/c/house-prices-advanced-regression-techniques). Utilisé ici à but éducatif/portfolio.
