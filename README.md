@@ -1,4 +1,4 @@
-### Prédiction de prix immobiliers — Machine Learning
+# Prédiction de prix immobiliers — Machine Learning
 
 ## 1. Contexte et objectif
 
@@ -81,3 +81,15 @@ Ridge et Lasso ont donné de meilleurs résultats que Random Forest et XGBoost s
 ## Stack technique
 
 Python · pandas · numpy · scikit-learn · xgboost · shap · matplotlib · seaborn · Jupyter
+
+## Installation
+
+```bash
+git clone https://github.com/GriadeDev/house-price-prediction.git
+cd house-price-prediction
+python -m venv venv
+venv\Scripts\Activate.ps1   
+pip install -r requirements.txt
+```
+
+Le dataset (`train.csv`, `data_description.txt`) est déjà inclus dans le dossier `data/`. Il ne reste plus qu'à ouvrir le notebook `01_exploration.ipynb` dans VS Code ou Jupyter, et sélectionner l'environnement `venv` comme kernel.
